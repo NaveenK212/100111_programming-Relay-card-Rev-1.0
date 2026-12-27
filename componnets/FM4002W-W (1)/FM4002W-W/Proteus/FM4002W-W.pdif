@@ -1,0 +1,105 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "FM4002W-W"
+   (description "Rectifiers 1A 100V GP")
+   (family "ANA")
+   (package "DIOM5025X231N")
+   (attribute "Datasheet Link" "")
+   (attribute "Geometry.Height" "2.31mm")
+   (attribute "Mouser Part Number" "583-FM4002W")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Rectron/FM4002W-W?qs=OWyR16g%2F6ytWNRAF2K4h9A%3D%3D")
+   (attribute "Manufacturer_Name" "Rectron")
+   (attribute "Manufacturer_Part_Number" "FM4002W-W")
+   (gate
+    (symbol "FM4002W-W")
+    (pin "K" 1 PS)
+    (pin "A" 2 PS)
+   )
+  )
+  (symbol "FM4002W-W"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 600 100) (pt 600 -200) (pt 200 -200) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "DIOM5025X231N"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -3.425 1.645)
+      (pt 3.425 1.645)
+      (pt 3.425 -1.645)
+      (pt -3.425 -1.645)
+      (pt -3.425 1.645))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.502 1.242)
+      (pt 2.502 1.242)
+      (pt 2.502 -1.242)
+      (pt -2.502 -1.242)
+      (pt -2.502 1.242))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -2.502 0.442)
+      (pt -1.702 1.242))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt 2.502 1.242)
+      (pt -2.85 1.242))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -2.502 -1.242)
+      (pt 2.502 -1.242))))
+   (leg 1 (pt -2.05 0) (padstack 0))
+   (leg 2 (pt 2.05 0) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 1.6 2.25 0 0 0))
+   )
+   (model "FM4002W-W.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

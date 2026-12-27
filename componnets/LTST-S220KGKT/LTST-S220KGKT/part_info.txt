@@ -1,0 +1,9 @@
+Manufacturer=Lite-On
+PartNumber=LTST-S220KGKT
+PartCategory=LED
+PackageCategory=Other
+PinCount=2
+Version=1.1
+Released=2019-01-31 14:52:25
+Downloaded=2026-11-19 08:04:01
+3D=Y

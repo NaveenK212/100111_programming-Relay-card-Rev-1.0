@@ -1,0 +1,16 @@
+.0ZCG0110BF2B :1 ;Resettable Fuses - PPTC
+FUSC4632X130N
+*STM F
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN 0ZCG0110BF2B
+~!Mouser Part Number (530-0ZCG0110BF2B)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Bel-Fuse/0ZCG0110BF2B?qs=SRYZG9HaIQ2Phb8oqvu9NQ%3D%3D)
+~!Manufacturer_Name (BelFuse)
+~!Manufacturer_Part_Number (0ZCG0110BF2B)
+~!Link Datasheet (https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/44944b3a27f8483a7253631e04029a1a.pdf)
+~!Height (1.3mm)
+~!3D_Model (0ZCG0110BF2B)
+"0ZCG0110BF2B"
+1.1!U 2.1!U 

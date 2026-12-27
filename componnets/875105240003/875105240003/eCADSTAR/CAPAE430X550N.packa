@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "875105240003"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-08-20-06:11:44)
+    (mountForm default
+        (footprintRef "CAPAE430X550N")
+        (spec "System")
+    )
+)

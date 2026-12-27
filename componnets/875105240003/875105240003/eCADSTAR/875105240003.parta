@@ -1,0 +1,66 @@
+(Japanese_coding: sjis)
+(function "ECS_467980"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-08-20-06:11:44)
+    (utime 2026-03-13-11:01:24)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "875105240003")
+)
+
+
+(pinAssign "ECS_467980"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-08-20-06:11:44)
+    (utime 2026-03-13-11:01:24)
+    (interface
+        (port "1" (symbPinId 1) (portName "+") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "-") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_467980")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "875105240003")
+)
+
+
+(part "875105240003"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2020-08-20-06:11:44)
+    (utime 2026-03-13-11:01:24)
+    (packageRef "875105240003")
+    (pinAssignRef "ECS_467980")
+    (interface
+        (port "1" (symbPinId 1) (portName "+") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "-") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "C")
+    (property "description" "WCAP-PSLP Aluminum Polymer Capacitors PSEB055220M010DVCTAB000; SMT V-Chip; 22 F +/- 20%; 10 V(DC); 2000 h; -55C / +105C; size DxL 4.0 x 5.5; ESR 45 m; Max. Iripple 1200 mA @100 kHz; LC 300 A; DF 8 %")
+    (property "Mouser_Part_Number" "710-875105240003")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/875105240003?qs=0KOYDY2FL282KEcNG6fgug%3D%3D")
+    (property "Manufacturer_Name" "Wurth Elektronik")
+    (property "Manufacturer_Part_Number" "875105240003")
+    (property "Datasheet_Link" "https://www.we-online.com/catalog/datasheet/875105240003.pdf")
+    (property "compAreaTopHeight" 5.5)
+)
+
+

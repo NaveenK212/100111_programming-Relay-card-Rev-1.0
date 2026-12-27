@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 875105240003
+D WCAP-PSLP Aluminum Polymer Capacitors PSEB055220M010DVCTAB000; SMT V-Chip; 22 F +/- 20%; 10 V(DC); 2000 h; -55C / +105C; size DxL 4.0 x 5.5; ESR 45 m; Max. Iripple 1200 mA @100 kHz; LC 300 A; DF 8 %
+K
+F https://www.we-online.com/catalog/datasheet/875105240003.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,66 @@
+(Japanese_coding: sjis)
+(function "ECS_1338782"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2022-11-21-03:12:59)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "FM4002W-W")
+)
+
+
+(pinAssign "ECS_1338782"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2022-11-21-03:12:59)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portName "K") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "A") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_1338782")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "FM4002W-W")
+)
+
+
+(part "FM4002W-W"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2022-11-21-03:12:59)
+    (utime 2023-03-07-16:10:32)
+    (packageRef "FM4002W-W")
+    (pinAssignRef "ECS_1338782")
+    (interface
+        (port "1" (symbPinId 1) (portName "K") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "A") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "YES")
+    (property "refDesPrefix" "BR")
+    (property "description" "Rectifiers 1A 100V GP")
+    (property "Mouser_Part_Number" "583-FM4002W")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Rectron/FM4002W-W?qs=OWyR16g%2F6ytWNRAF2K4h9A%3D%3D")
+    (property "Manufacturer_Name" "Rectron")
+    (property "Manufacturer_Part_Number" "FM4002W-W")
+    (property "Datasheet_Link" "")
+    (property "compAreaTopHeight" 2.31)
+)
+
+

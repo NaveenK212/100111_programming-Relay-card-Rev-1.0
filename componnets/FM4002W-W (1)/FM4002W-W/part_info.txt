@@ -1,0 +1,9 @@
+Manufacturer=Rectron
+PartNumber=FM4002W-W
+PartCategory=Bridge Rectifier
+PackageCategory=Diodes Moulded
+PinCount=2
+Version=1.1
+Released=2022-11-21 03:12:59
+Downloaded=2026-11-19 08:05:58
+3D=Y

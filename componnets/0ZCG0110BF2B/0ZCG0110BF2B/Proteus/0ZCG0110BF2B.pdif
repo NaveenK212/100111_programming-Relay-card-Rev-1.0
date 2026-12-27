@@ -1,0 +1,95 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "0ZCG0110BF2B"
+   (description "Resettable Fuses - PPTC")
+   (family "ANA")
+   (package "FUSC4632X130N")
+   (attribute "Datasheet Link" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/44944b3a27f8483a7253631e04029a1a.pdf")
+   (attribute "Geometry.Height" "1.3mm")
+   (attribute "Mouser Part Number" "530-0ZCG0110BF2B")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bel-Fuse/0ZCG0110BF2B?qs=SRYZG9HaIQ2Phb8oqvu9NQ%3D%3D")
+   (attribute "Manufacturer_Name" "BelFuse")
+   (attribute "Manufacturer_Part_Number" "0ZCG0110BF2B")
+   (gate
+    (symbol "0ZCG0110BF2B")
+    (pin "1" 1 PS)
+    (pin "2" 2 PS)
+   )
+  )
+  (symbol "0ZCG0110BF2B"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 50) (pt 500 50) (pt 500 -50) (pt 200 -50) (pt 200 50) (closed))
+   )
+   (graphic
+    (stroke 10)
+    (path (pt 220 -80) (pt 280 -80) (pt 420 80) (pt 480 80))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 0 -10) (rot 0) (just TOP LEFT) (visible false))
+    (number (pt 0 10) (rot 0) (just BOTTOM LEFT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 700 0) (rot 0) (mir X) (visible true))
+    (name (pt 0 -10) (rot 0) (just TOP LEFT) (visible false))
+    (number (pt 0 10) (rot 0) (just BOTTOM LEFT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "FUSC4632X130N"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -2.97 1.965)
+      (pt 2.97 1.965)
+      (pt 2.97 -1.965)
+      (pt -2.97 -1.965)
+      (pt -2.97 1.965))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.275 1.62)
+      (pt 2.275 1.62)
+      (pt 2.275 -1.62)
+      (pt -2.275 -1.62)
+      (pt -2.275 1.62))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt 0 1.52)
+      (pt 0 -1.52))))
+   (leg 1 (pt -2.065 0) (padstack 0))
+   (leg 2 (pt 2.065 0) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 1.31 3.43 0 0 90))
+   )
+   (model "0ZCG0110BF2B.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "DIOM5025X231N"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "DIOM5025X231N")
+        (spec "default")
+    )
+)

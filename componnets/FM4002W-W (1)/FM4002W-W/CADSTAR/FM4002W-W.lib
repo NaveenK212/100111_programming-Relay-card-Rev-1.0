@@ -1,0 +1,16 @@
+.FM4002W-W :1 ;Rectifiers 1A 100V GP
+DIOM5025X231N
+*STM BR
+*NGS
+*PLB 1="K" 2="A"
+*MXP 2
+*DFN FM4002W-W
+~!Mouser Part Number (583-FM4002W)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Rectron/FM4002W-W?qs=OWyR16g%2F6ytWNRAF2K4h9A%3D%3D)
+~!Manufacturer_Name (Rectron)
+~!Manufacturer_Part_Number (FM4002W-W)
+~!Link Datasheet (-)
+~!Height (2.31mm)
+~!3D_Model (FM4002W-W)
+FM4002W-W
+1.1!U 2.1!U 

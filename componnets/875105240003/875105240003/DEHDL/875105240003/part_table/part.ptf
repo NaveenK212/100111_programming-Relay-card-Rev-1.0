@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '875105240003'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Wurth Elektronik", "875105240003" (!) = "", "CAPAE430X550N", "Capacitor Al Electrolytic", "710-875105240003", "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/875105240003?qs=0KOYDY2FL282KEcNG6fgug%3D%3D", "WCAP-PSLP Aluminum Polymer Capacitors PSEB055220M010DVCTAB000; SMT V-Chip; 22 F +/- 20%; 10 V(DC); 2000 h; -55C / +105C; size DxL 4.0 x 5.5; ESR 45 m; Max. Iripple 1200 mA @100 kHz; LC 300 A; DF 8 %", "https://www.we-online.com/catalog/datasheet/875105240003.pdf", "5.5 mm"
+END_PART
+
+END.

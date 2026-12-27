@@ -1,0 +1,9 @@
+Manufacturer=BelFuse
+PartNumber=0ZCG0110BF2B
+PartCategory=Resettable Fuse
+PackageCategory=Fuses Chip
+PinCount=2
+Version=2.1
+Released=2016-03-22 12:03:30
+Downloaded=2026-11-19 08:11:15
+3D=Y

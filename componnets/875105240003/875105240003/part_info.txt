@@ -1,0 +1,9 @@
+Manufacturer=Würth Elektronik
+PartNumber=875105240003
+PartCategory=Capacitor
+PackageCategory=Capacitor Al Electrolytic
+PinCount=2
+Version=5.1
+Released=2020-08-20 06:11:44
+Downloaded=2026-11-19 07:58:12
+3D=Y

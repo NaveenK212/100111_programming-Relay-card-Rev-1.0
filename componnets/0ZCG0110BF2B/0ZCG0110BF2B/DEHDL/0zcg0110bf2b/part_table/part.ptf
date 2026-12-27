@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '0ZCG0110BF2B'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "BelFuse", "0ZCG0110BF2B" (!) = "", "FUSC4632X130N", "Fuses Chip", "530-0ZCG0110BF2B", "https://www.mouser.co.uk/ProductDetail/Bel-Fuse/0ZCG0110BF2B?qs=SRYZG9HaIQ2Phb8oqvu9NQ%3D%3D", "Resettable Fuses - PPTC", "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/44944b3a27f8483a7253631e04029a1a.pdf", "1.3 mm"
+END_PART
+
+END.

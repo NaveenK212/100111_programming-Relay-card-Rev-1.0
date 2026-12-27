@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'FM4002W_W'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Rectron", "FM4002W-W" (!) = "", "DIOM5025X231N", "Diodes Moulded", "583-FM4002W", "https://www.mouser.co.uk/ProductDetail/Rectron/FM4002W-W?qs=OWyR16g%2F6ytWNRAF2K4h9A%3D%3D", "Rectifiers 1A 100V GP", "", "2.31 mm"
+END_PART
+
+END.
